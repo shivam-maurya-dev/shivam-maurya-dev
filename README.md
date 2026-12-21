@@ -46,11 +46,14 @@
 - **Attendance System** — Flutter personal project
 - **Lung Cancer Prediction** — Python college project
 
-### 🏆 GitHub Trophies
+### 🏅 Achievement Medals
 
 <div align="center">
 
-<img src="https://gitshine.com/trophy?username=shivam101101102-del&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=6" width="100%" />
+<img src="https://raw.githubusercontent.com/shivam101101102-del/shivam101101102-del/main/assets/medals/live-app.svg" width="150" />
+<img src="https://raw.githubusercontent.com/shivam101101102-del/shivam101101102-del/main/assets/medals/bca.svg" width="150" />
+<img src="https://raw.githubusercontent.com/shivam101101102-del/shivam101101102-del/main/assets/medals/ojt.svg" width="150" />
+<img src="https://raw.githubusercontent.com/shivam101101102-del/shivam101101102-del/main/assets/medals/developer.svg" width="150" />
 
 </div>
 
