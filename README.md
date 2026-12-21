@@ -41,9 +41,16 @@
 
 ### 📱 Things I've Built
 
-- **Baba Mitra** — live on Google Play; booth/team/volunteer management, vote tracking with verification, team hierarchy, shareable PDF reports
-- **Retail Mitra** — Flutter personal project for retail management
-- **Attendance System** — Flutter personal project
+<div align="center">
+
+| 🚀 Baba Mitra | 🛒 Retail Mitra | ✅ Attendance System |
+| :---: | :---: | :---: |
+| Live voter/member-management app on Google Play | Flutter retail management app | Flutter attendance tracking app |
+| ![.NET MAUI](https://img.shields.io/badge/.NET_MAUI-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) |
+| [![Google Play](https://img.shields.io/badge/Get_it_on-Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.babamitra.app) | Personal project | Personal project |
+
+</div>
+
 - **Lung Cancer Prediction** — Python college project
 
 ### 🏅 Achievement Medals
