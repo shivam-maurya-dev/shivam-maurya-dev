@@ -53,7 +53,7 @@
 <img src="https://raw.githubusercontent.com/shivam101101102-del/shivam101101102-del/main/assets/medals/live-app.svg" width="150" />
 <img src="https://raw.githubusercontent.com/shivam101101102-del/shivam101101102-del/main/assets/medals/bca.svg" width="150" />
 <img src="https://raw.githubusercontent.com/shivam101101102-del/shivam101101102-del/main/assets/medals/ojt.svg" width="150" />
-<img src="https://raw.githubusercontent.com/shivam101101102-del/shivam101101102-del/main/assets/medals/developer.svg?v=2" width="150" />
+<img src="https://raw.githubusercontent.com/shivam101101102-del/shivam101101102-del/main/assets/medals/developer.svg?v=3" width="150" />
 
 </div>
 
