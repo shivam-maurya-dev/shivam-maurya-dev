@@ -50,7 +50,7 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=shivam101101102-del&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=6" width="100%" />
+<img src="https://gitshine.com/trophy?username=shivam101101102-del&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=6" width="100%" />
 
 </div>
 
@@ -66,7 +66,7 @@
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=shivam101101102-del&theme=tokyonight&hide_border=true" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shivam101101102-del&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://gitshine.com/graph?username=shivam101101102-del&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
