@@ -5,7 +5,7 @@
 <circle cx="90" cy="128" r="62" fill="url(#g)" stroke="#0369a1" stroke-width="5"/>
 <circle cx="90" cy="128" r="50" fill="none" stroke="#ffffff" stroke-opacity=".65" stroke-width="2" stroke-dasharray="4 5"/>
 <rect x="-40" y="60" width="34" height="140" fill="url(#shine)" transform="rotate(24 90 128)"><animate attributeName="x" values="-60;190" dur="2.8s" repeatCount="indefinite"/></rect>
-<text x="90" y="122" text-anchor="middle" font-family="Arial" font-size="34" font-weight="bold" fill="#0a2540">&lt;/&gt;</text>
+<text x="90" y="122" text-anchor="middle" font-family="Arial" font-size="34" font-weight="bold" fill="#0a2540">&lt;/&gt;lt;/&gt;</text>
 <text x="90" y="150" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="#0a2540">JUNIOR DEV</text>
 <text x="90" y="212" text-anchor="middle" font-family="Arial" font-size="12.5" fill="#57606a">.NET MAUI · Flutter</text>
 </svg>
