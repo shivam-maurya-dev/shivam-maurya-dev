@@ -6,6 +6,14 @@
 
 </div>
 
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=shivam101101102-del&label=Profile%20Views&color=1d6fb8&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/shivam101101102-del?label=Followers&style=for-the-badge&color=0a2540&logo=github)
+![Stars](https://img.shields.io/github/stars/shivam101101102-del?label=Total%20Stars&style=for-the-badge&color=ffb400&logo=github)
+
+</div>
+
 🚀 **Shipped & live:** [Baba Mitra](https://play.google.com/store/apps/details?id=com.babamitra.app) — a voter/member-management Android app on Google Play, built with .NET MAUI Blazor Hybrid, ASP.NET Core Web API and MySQL, with role-based access, JWT-secured APIs, offline/online sync and PDF reports.
 
 ### 🛠️ Tech Stack
@@ -38,12 +46,27 @@
 - **Attendance System** — Flutter personal project
 - **Lung Cancer Prediction** — Python college project
 
+### 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=shivam101101102-del&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=6" width="100%" />
+
+</div>
+
 ### 📊 GitHub Stats
 
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=shivam101101102-del&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivam101101102-del&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=shivam101101102-del&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shivam101101102-del&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
@@ -63,6 +86,12 @@
 
 - Software Developer Intern at OWY Technosys Pvt. Ltd., Surat
 - Learning every day — cleaner architecture, better APIs, smoother apps
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+
+</div>
 
 ### 📫 Connect With Me
 
