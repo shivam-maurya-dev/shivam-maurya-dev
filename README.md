@@ -8,9 +8,9 @@
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=shivam101101102-del&label=Profile%20Views&color=1d6fb8&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/shivam101101102-del?label=Followers&style=for-the-badge&color=0a2540&logo=github)
-![Stars](https://img.shields.io/github/stars/shivam101101102-del?label=Total%20Stars&style=for-the-badge&color=ffb400&logo=github)
+![Profile Views](https://komarev.com/ghpvc/?username=shivam-maurya-dev&label=Profile%20Views&color=1d6fb8&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/shivam-maurya-dev?label=Followers&style=for-the-badge&color=0a2540&logo=github)
+![Stars](https://img.shields.io/github/stars/shivam-maurya-dev?label=Total%20Stars&style=for-the-badge&color=ffb400&logo=github)
 
 </div>
 
@@ -50,10 +50,10 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/shivam101101102-del/shivam101101102-del/main/assets/medals/live-app.svg" width="150" />
-<img src="https://raw.githubusercontent.com/shivam101101102-del/shivam101101102-del/main/assets/medals/bca.svg" width="150" />
-<img src="https://raw.githubusercontent.com/shivam101101102-del/shivam101101102-del/main/assets/medals/ojt.svg" width="150" />
-<img src="https://cdn.jsdelivr.net/gh/shivam101101102-del/shivam101101102-del@main/assets/medals/developer.svg" width="150" />
+<img src="https://raw.githubusercontent.com/shivam-maurya-dev/shivam-maurya-dev/main/assets/medals/live-app.svg" width="150" />
+<img src="https://raw.githubusercontent.com/shivam-maurya-dev/shivam-maurya-dev/main/assets/medals/bca.svg" width="150" />
+<img src="https://raw.githubusercontent.com/shivam-maurya-dev/shivam-maurya-dev/main/assets/medals/ojt.svg" width="150" />
+<img src="https://cdn.jsdelivr.net/gh/shivam-maurya-dev/shivam-maurya-dev@main/assets/medals/developer.svg" width="150" />
 
 </div>
 
@@ -61,15 +61,15 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shivam101101102-del&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivam101101102-del&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shivam-maurya-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivam-maurya-dev&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=shivam101101102-del&theme=tokyonight&hide_border=true" />
-<img src="https://gitshine.com/graph?username=shivam101101102-del&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://streak-stats.demolab.com?user=shivam-maurya-dev&theme=tokyonight&hide_border=true" />
+<img src="https://gitshine.com/graph?username=shivam-maurya-dev&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
@@ -78,9 +78,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shivam101101102-del/shivam101101102-del/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shivam101101102-del/shivam101101102-del/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/shivam101101102-del/shivam101101102-del/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shivam-maurya-dev/shivam-maurya-dev/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shivam-maurya-dev/shivam-maurya-dev/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/shivam-maurya-dev/shivam-maurya-dev/output/github-contribution-grid-snake.svg" />
 </picture>
 
 </div>
