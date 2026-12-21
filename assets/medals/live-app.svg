@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="230" viewBox="0 0 180 230">
+<defs><radialGradient id="g" cx="35%" cy="30%"><stop offset="0%" stop-color="#ffffff" stop-opacity=".9"/><stop offset="35%" stop-color="#ffd700"/><stop offset="100%" stop-color="#b8860b"/></radialGradient>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<polygon points="62,8 86,8 90,78 74,78" fill="#1d6fb8"/><polygon points="94,8 118,8 106,78 90,78" fill="#0a2540"/>
+<circle cx="90" cy="128" r="62" fill="url(#g)" stroke="#b8860b" stroke-width="5"/>
+<circle cx="90" cy="128" r="50" fill="none" stroke="#ffffff" stroke-opacity=".65" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="-40" y="60" width="34" height="140" fill="url(#shine)" transform="rotate(24 90 128)"><animate attributeName="x" values="-60;190" dur="2.8s" repeatCount="indefinite"/></rect>
+<text x="90" y="122" text-anchor="middle" font-family="Arial" font-size="34" font-weight="bold" fill="#0a2540">★</text>
+<text x="90" y="150" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="#0a2540">LIVE APP</text>
+<text x="90" y="212" text-anchor="middle" font-family="Arial" font-size="12.5" fill="#57606a">Baba Mitra on Play Store</text>
+</svg>
