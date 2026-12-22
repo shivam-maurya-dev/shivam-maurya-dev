@@ -57,10 +57,10 @@
 
 <div align="center">
 
-<a href="https://play.google.com/store/apps/details?id=com.babamitra.app"><img src="https://raw.githubusercontent.com/shivam-maurya-dev/shivam-maurya-dev/main/assets/medals/live-app.svg" width="150" /></a>
-<a href="https://www.linkedin.com/in/shivam-maurya-99b9a0457/"><img src="https://raw.githubusercontent.com/shivam-maurya-dev/shivam-maurya-dev/main/assets/medals/bca.svg" width="150" /></a>
-<a href="https://www.linkedin.com/in/shivam-maurya-99b9a0457/"><img src="https://raw.githubusercontent.com/shivam-maurya-dev/shivam-maurya-dev/main/assets/medals/ojt.svg" width="150" /></a>
-<a href="https://shivam-maurya-dev.github.io/"><img src="https://cdn.jsdelivr.net/gh/shivam-maurya-dev/shivam-maurya-dev@main/assets/medals/developer.svg" width="150" /></a>
+<a href="https://shivam-maurya-dev.github.io/achievements/live-app.html"><img src="https://raw.githubusercontent.com/shivam-maurya-dev/shivam-maurya-dev/main/assets/medals/live-app.svg" width="150" /></a>
+<a href="https://shivam-maurya-dev.github.io/achievements/bca.html"><img src="https://raw.githubusercontent.com/shivam-maurya-dev/shivam-maurya-dev/main/assets/medals/bca.svg" width="150" /></a>
+<a href="https://shivam-maurya-dev.github.io/achievements/ojt.html"><img src="https://raw.githubusercontent.com/shivam-maurya-dev/shivam-maurya-dev/main/assets/medals/ojt.svg" width="150" /></a>
+<a href="https://shivam-maurya-dev.github.io/achievements/developer.html"><img src="https://cdn.jsdelivr.net/gh/shivam-maurya-dev/shivam-maurya-dev@main/assets/medals/developer.svg" width="150" /></a>
 
 </div>
 
